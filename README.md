@@ -2,6 +2,10 @@
 
 ![Awesome Mobile Sync & Edge Database Banner](assets/banner.svg)
 
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+<a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+
 ## Top Mobile Sync & Edge Database Ecosystem 🚀
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
@@ -106,6 +110,26 @@ Star the repo ⭐ if you find it useful!
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Mobile sync and edge databases storing sensitive user data on-device must enforce **SQLCipher / OS-level database encryption**, secure key storage (Keychain/Keystore), and server-side **Row-Level Security (RLS)**.
 - Self-hosted open-source sync engines require careful **schema migration planning**, deterministic **conflict-resolution policies**, and **bandwidth-aware delta compaction**.
+
+---
+
+## 🌟 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Mobile-Sync-Edge-Database&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Mobile-Sync-Edge-Database&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Mobile-Sync-Edge-Database&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Mobile-Sync-Edge-Database&type=date&legend=top-left)
+
+---
+
+## ❤️ Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** to create your own curated list
+- 📢 **Sharing** with your network
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Thank you for your support! 🙏
 
 ---
 
