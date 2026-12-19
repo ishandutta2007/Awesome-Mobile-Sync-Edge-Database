@@ -147,7 +147,7 @@
         paint-order="stroke fill"
         stroke="none"
         style="filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3));">
-    Awesome Mobile Sync & Edge Database
+    Awesome Mobile Sync &amp; Edge Database
   </text>
   
   <!-- Subtitle (FOREGROUND) -->
